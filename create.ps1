@@ -34,6 +34,7 @@ $account = [PSCustomObject]@{
         sis_user_id       = "$($Actioncontext.Data.sis_user_id)"
         integration_id    = ''
     }
+    enable_sis_reactivation = $true
 }
 
 #region functions
