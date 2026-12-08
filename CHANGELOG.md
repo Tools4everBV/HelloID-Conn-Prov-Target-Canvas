@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com), and this project adheres to [Semantic Versioning](https://semver.org).
 
+
+
+## [2.0.1] - 08-12-2026
+
+### Added
+
+- added setting enable_sis_reactivation on the _create_ ; When true, Canvas will first try to re-activate a deleted user with matching sis_user_id if possible.
+
 ## [2.0.0] - 27-07-2026
 
 ### Added
